@@ -548,39 +548,6 @@
         "es": "El código fuente de mi página web/currículum desarrollado en Python.",
         "en": "The source code for my website/resume developed in Python."
       }
-    },
-    {
-      "name": {
-        "es": "Gestor de facturas",
-        "en": "Billing manage"
-      },
-      "url": "https://github.com/SANMOSSA/Gestor_facturas/",
-      "description": {
-        "es": "Un gestor sencillo para almacenar y procesar facturas personales para ayudar a declarar renta",
-        "en": "A simple manager to store and process personal invoices to help with tax filing"
-      }
-    },
-    {
-      "name": {
-        "es": "Descargar Peliculas, Series y Anime",
-        "en": "Download Movies, Shows, and Anime"
-      },
-      "url": "https://github.com/SANMOSSA/Descargar_Peliculas_Series_Anime/",
-      "description": {
-        "es": "Un gestor de descargas sencillo enfocado en facilitar la gestión y descarga de películas, series y anime de forma local.",
-        "en": "A simple download manager focused on facilitating the local management and download of movies, TV series, and anime."
-      }
-    },
-    {
-      "name": {
-        "es": "Gestor de horas en dynamics",
-        "en": "Timesheet Manager in Dynamics"
-      },
-      "url": "https://github.com/SANMOSSA/GestorHorasDynamics/",
-      "description": {
-        "es": "Un código de automatización sencillo para registrar de forma ágil y rápida las horas de los proyectos en Microsoft Dynamics.",
-        "en": "A simple automation script to quickly and efficiently log project hours in Microsoft Dynamics."
-      }
     }
   ]
 }
