@@ -4,7 +4,7 @@
     "en"
   ],
   "default_language": "es",
-  "command": "$ wget -P ~/downloads resume.pdf",
+  "command": "$ export resume.pdf",
   "profile": {
     "name": "Santiago Murillo Ossa",
     "title": {
@@ -14,8 +14,8 @@
     "email": "murillosantiago157@gmail.com",
     "website": "https://sanmossa.org",
     "summary": {
-      "es": "Ingeniero en sistemas con sólida experiencia en desarrollo backend, integración de servicios en la nube y dirección técnica de proyectos móviles. Actualmente me desempeño como Development Manager en PartnerHelper, liderando el desarrollo de una aplicación iOS para la gestión eficiente de citas médicas mediante el uso de IA, diseñando y manteniendo el backend con integraciones en Azure y Microsoft Dynamics, y coordinando el desarrollo de agentes de inteligencia artificial basados en Large Language Models (LLMs) en Azure para empresas.\n\nPoseo competencias avanzadas en Python y Flask, con enfoque en la implementación de soluciones escalables, seguras y alineadas con buenas prácticas de despliegue. En la mayoría de mis proyectos aplico Programación Orientada a Objetos (POO), principios SOLID y el patrón Modelo-Vista-Controlador (MVC), garantizando arquitecturas limpias, mantenibles y fáciles de escalar.\n\nHe desarrollado proyectos de procesamiento de lenguaje natural, transcripción de audio y generación de voz sintética, además del diseño de agentes conversacionales (voz, texto y chat) orientados a la adquisición y soporte de clientes por medio de los canales de Meta y chats webs. Estas soluciones integran IA en sistemas internos corporativos, optimizando procesos y mejorando la experiencia de usuario.\n\nAdicionalmente, he desarrollado aplicaciones de automatización para la optimización de procesos personales y organizacionales, incluyendo sistemas de descargas automaticas y scripts de tareas repetitivas. Me caracterizo por mis habilidades analíticas, capacidad de resolución de problemas, adaptabilidad a nuevas tecnologías y compromiso con la entrega de soluciones efectivas y escalables. Soy hablante nativo de español y cuento con nivel intermedio de inglés.",
-      "en": "Software Engineer with strong experience in backend development, cloud service integration, and technical leadership of mobile projects. Currently serving as a Development Manager at PartnerHelper, leading the development of an iOS application for efficient medical appointment management using AI, designing and maintaining the backend with Azure and Microsoft Dynamics integrations, and coordinating the development of AI agents powered by Large Language Models (LLMs) in Azure for businesses.\n\nI possess advanced skills in Python and Flask, with a strong focus on implementing scalable, secure solutions aligned with best deployment practices. In most of my projects, I apply Object-Oriented Programming (OOP), SOLID principles, and the Model-View-Controller (MVC) pattern, ensuring clean, maintainable, and easily scalable architectures.\n\nI have developed projects in natural language processing, audio transcription, and synthetic voice generation, as well as the design of conversational agents (voice, text, and chat) focused on customer acquisition and support through Meta channels and web chats. These solutions integrate AI into corporate internal systems, optimizing processes and enhancing the user experience.\n\nAdditionally, I have developed automation applications to optimize personal and organizational processes, including automatic download systems and repetitive task scripts. I am characterized by my analytical skills, problem-solving ability, adaptability to new technologies, and commitment to delivering effective and scalable solutions. I am a native Spanish speaker with intermediate English proficiency."
+      "es": "Ingeniero en Sistemas y Computación | AI & Backend Manager. Especializado en diseñar arquitecturas escalables en la nube (Azure, GCP) y desarrollar agentes conversacionales basados en LLMs (voz y texto) para automatizar procesos empresariales. Experiencia liderando equipos de desarrollo móvil y backend, e integrando soluciones de IA con ecosistemas corporativos como Microsoft Dynamics.",
+      "en": "Systems and Computer Engineering professional | AI & Backend Manager. Specialized in designing scalable cloud architectures (Azure, GCP) and building LLM-based conversational agents (voice and text) to automate business processes. Experienced in leading mobile and backend development teams and integrating AI solutions with corporate ecosystems such as Microsoft Dynamics."
     }
   },
   "social": [
@@ -96,36 +96,36 @@
       "image": "images/partnerhelper.png",
       "icon": "work",
       "description": {
-        "es": "Líder en inteligencia artificial, responsable del desarrollo de una app iOS de citas médicas con IA y de la creación de agentes de IA para empresas.",
-        "en": "AI leader responsible for developing an iOS medical appointment application that uses AI, and for creating AI agents for businesses."
+        "es": "Responsable del liderazgo técnico y la arquitectura de soluciones de inteligencia artificial orientadas a negocio, con foco en automatización, experiencia de usuario e integración con ecosistemas corporativos.",
+        "en": "Responsible for technical leadership and architecture of business-oriented AI solutions, focused on automation, user experience, and integration with corporate ecosystems."
       },
       "bullets": [
         {
-          "icon": "smart_toy",
+          "icon": "group",
           "item": {
-            "es": "Diseño y desarrollo de agentes de inteligencia artificial basados en LLMs para empresas.",
-            "en": "Design and deployment of LLM-based AI agents for businesses."
+            "es": "Liderazgo técnico de un equipo multidisciplinario para el lanzamiento de un add-on de citas médicas impulsado por IA, reduciendo la fricción en la interacción de los médicos.",
+            "en": "Technical leadership of a multidisciplinary team for the launch of an AI-powered medical appointments add-on, reducing friction in physician interactions."
           }
         },
         {
-          "icon": "phone_iphone",
+          "icon": "smart_toy",
           "item": {
-            "es": "Lider del desarrollo y arquitectura de una aplicación iOS para citas médicas.",
-            "en": "Leader of the development and architecture of an iOS application for medical appointments."
+            "es": "Arquitectura y despliegue de agentes conversacionales basados en LLMs en Azure AI Foundry, integrados con Microsoft Dynamics para automatizar la atención al cliente.",
+            "en": "Architecture and deployment of LLM-based conversational agents in Azure AI Foundry, integrated with Microsoft Dynamics to automate customer service."
           }
         },
         {
           "icon": "cloud_upload",
           "item": {
-            "es": "Integración y despliegue con Azure y Microsoft Dynamics.",
-            "en": "Integration and deployment on Azure and Microsoft Dynamics."
+            "es": "Integración y despliegue de soluciones sobre Azure y Microsoft Dynamics.",
+            "en": "Integration and deployment of solutions on Azure and Microsoft Dynamics."
           }
         },
         {
-          "icon": "group",
+          "icon": "architecture",
           "item": {
-            "es": "Coordinación de equipos y gestión de cronogramas de entrega.",
-            "en": "Coordination of teams and management of delivery schedules."
+            "es": "Definición de lineamientos técnicos y de arquitectura para asegurar escalabilidad, mantenibilidad y alineación con objetivos del negocio.",
+            "en": "Definition of technical and architectural guidelines to ensure scalability, maintainability, and alignment with business goals."
           }
         }
       ]
@@ -151,30 +151,30 @@
       "image": "images/partnerhelper.png",
       "icon": "work",
       "description": {
-        "es": "Desarrollador enfocado en el backend de una aplicacion iOS para citas medicas.",
-        "en": "Backend-focused developer for an iOS medical appointment applications."
+        "es": "Rol enfocado en construcción backend, integraciones empresariales y soporte técnico a la operación de una aplicación móvil para citas médicas.",
+        "en": "Role focused on backend development, enterprise integrations, and technical support for the operation of a mobile application for medical appointments."
       },
       "bullets": [
         {
+          "icon": "code",
           "item": {
-            "es": "Desarrollo de APIs que habilitan funcionalidades clave en una aplicación de iOS para citas médicas.",
-            "en": "Development of APIs that enable key features in an iOS application for medical appointments."
-          },
-          "icon": "code"
+            "es": "Diseñé y mantuve las APIs REST (Python/Flask) que conectaban una aplicación móvil con Microsoft Dynamics y Azure, garantizando disponibilidad y sincronización de datos en tiempo real.",
+            "en": "Designed and maintained REST APIs (Python/Flask) connecting a mobile application with Microsoft Dynamics and Azure, ensuring availability and real-time data synchronization."
+          }
         },
         {
           "icon": "cloud_upload",
           "item": {
-            "es": "Integración y despliegue con Azure y Microsoft Dynamics.",
-            "en": "Integration and deployment on Azure and Microsoft Dynamics."
+            "es": "Implementé integraciones entre backend, servicios en la nube y sistemas corporativos para soportar funcionalidades clave del producto.",
+            "en": "Implemented integrations across the backend, cloud services, and corporate systems to support key product capabilities."
           }
         },
         {
+          "icon": "integration_instructions",
           "item": {
-            "es": "Colaboración en la arquitectura de servicios y en los procesos de despliegue.",
-            "en": "Collaboration on service architecture and deployment processes."
-          },
-          "icon": "integration_instructions"
+            "es": "Colaboré en la arquitectura de servicios y en los procesos de despliegue, contribuyendo a la estabilidad y evolución de la plataforma.",
+            "en": "Collaborated on service architecture and deployment processes, contributing to the platform's stability and evolution."
+          }
         }
       ]
     },
@@ -199,22 +199,29 @@
       "image": "images/utp.png",
       "icon": "school",
       "description": {
-        "es": "Desarrollador de una aplicativo web de gestion de salas de computo y control de los objetos perdidos.",
-        "en": "Developer of a web application to manage computer labs and control lost-and-found items."
+        "es": "Participación en el desarrollo e implementación de una solución web para la gestión de salas de cómputo y el control de inventario y objetos perdidos dentro de la universidad.",
+        "en": "Contributed to the development and implementation of a web solution for managing computer labs and controlling inventory and lost-and-found items within the university."
       },
       "bullets": [
         {
+          "icon": "code",
           "item": {
-            "es": "Desarrollo de funcionalidades backend/frontend para una aplicación de gestión de salas de cómputo y objetos perdidos.",
-            "en": "Development of back-end/front-end features for an application used to manage computer rooms and lost-and-found items."
-          },
-          "icon": "code"
+            "es": "Desarrollé e implementé desde cero el sistema web para la gestión de salas de cómputo y el control de inventario y objetos perdidos, digitalizando el flujo operativo del área.",
+            "en": "Developed and implemented from scratch the web system for managing computer labs and controlling inventory and lost-and-found items, digitizing the area's operational workflow."
+          }
+        },
+        {
+          "icon": "web",
+          "item": {
+            "es": "Participé en el desarrollo backend y frontend de la solución.",
+            "en": "Contributed to both the backend and frontend development of the solution."
+          }
         },
         {
           "icon": "build",
           "item": {
-            "es": "Desarrollo, despliegue y mantenimiento de la aplicación.",
-            "en": "Development, deployment, and maintenance of the application."
+            "es": "Realicé el despliegue y mantenimiento de la aplicación para asegurar su funcionamiento continuo.",
+            "en": "Handled deployment and maintenance of the application to ensure continuous operation."
           }
         }
       ]
